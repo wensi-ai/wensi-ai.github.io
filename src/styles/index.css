@@ -6,7 +6,8 @@
     --gold:#ffd100;
     --line:#e3e6e9;
     --soft:#f3f5f7;
-    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --sans:Arial,Helvetica,sans-serif;
+    --heading:'Trebuchet MS','Lucida Sans Unicode','Lucida Grande','Lucida Sans',Arial,sans-serif;
 }
 
 * {
@@ -22,7 +23,7 @@ body {
     background:var(--paper);
     color:var(--ink);
     font-family:var(--sans);
-    font-size:15px;
+    font-size:17px;
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
 }
@@ -90,10 +91,10 @@ a:focus-visible,button:focus-visible {
 }
 
 .page-heading h1 {
-    font-family:var(--sans);
-    font-size:clamp(44px,6vw,64px);
+    font-family:var(--heading);
+    font-size:36px;
     font-weight:650;
-    letter-spacing:-.045em;
+    letter-spacing:-.025em;
     margin-bottom:22px;
 }
 
@@ -157,7 +158,7 @@ a:focus-visible,button:focus-visible {
         padding:44px 0 32px;
     }
     .page-heading>p:last-child {
-        font-size:15px;
+        font-size:17px;
     }
     .desktop-break {
         display:none;
@@ -181,4 +182,30 @@ a:focus-visible,button:focus-visible {
 
 .text-link:hover, .text-link:focus-visible {
     border-bottom-color:var(--gold);
+}
+
+/* Align listing titles and the first row, reserving room for research filters. */
+.listing-header {
+    min-height:158px;
+    padding-top:42px;
+    display:flex;
+    flex-direction:column;
+}
+
+.listing-header .page-heading {
+    padding:0 0 18px;
+}
+
+.listing-header h1 {
+    margin-bottom:0;
+}
+
+.listing-header .research-toolbar {
+    margin-top:auto;
+}
+
+@media(max-width:650px) {
+    .listing-header {
+        min-height:192px;
+    }
 }

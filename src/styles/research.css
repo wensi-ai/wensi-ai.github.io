@@ -3,10 +3,9 @@
     justify-content:space-between;
     align-items:center;
     gap:18px;
-    border-top:1px solid var(--line);
     border-bottom:1px solid var(--line);
-    padding:18px 0;
-    margin-bottom:38px;
+    padding:0 0 16px;
+    margin-bottom:0;
 }
 
 .filter-buttons {
@@ -20,7 +19,7 @@
     background:transparent;
     padding:7px 12px;
     color:var(--muted);
-    font-size:12px;
+    font-size:15px;
     border-radius:3px;
 }
 
@@ -45,35 +44,16 @@
     gap:18px;
     flex-wrap:wrap;
     color:var(--muted);
-    font-size:10px;
-}
-
-.publication-year {
-    display:grid;
-    grid-template-columns:70px minmax(0,1fr);
-    gap:20px;
-    margin-bottom:34px;
-}
-
-.year-label {
-    font-family:var(--sans);
-    font-size:21px;
-    font-weight:600;
-    color:var(--muted);
-    padding-top:26px;
+    font-size:12px;
 }
 
 .publication {
     display:grid;
-    grid-template-columns:230px minmax(0,1fr);
+    grid-template-columns:minmax(0,340px) minmax(0,1fr);
     gap:28px;
-    padding:26px 0;
+    padding:22px 0;
     border-bottom:1px solid var(--line);
     align-items:start;
-}
-
-.publication-year .publication:first-child {
-    padding-top:22px;
 }
 
 .publication-image {
@@ -81,34 +61,45 @@
     width:100%;
 }
 
-.publication-image img {
+.publication-image img,
+.publication-image video {
+    display:block;
     width:100%;
     height:auto;
 }
 
 
-.venue {
-    font-size:10px;
-    text-transform:uppercase;
-    letter-spacing:.08em;
-    color:var(--accent);
-    font-weight:600;
-    margin-bottom:9px;
+.publication-video {
+    aspect-ratio:16 / 9;
 }
 
-.publication h3 {
-    font-size:17px;
+.publication-video iframe {
+    display:block;
+    width:100%;
+    height:100%;
+    border:0;
+}
+
+.venue {
+    font-size:16px;
+    color:var(--accent);
+    font-weight:600;
+    margin-bottom:3px;
+}
+
+.publication h2 {
+    font-size:20px;
     font-weight:600;
     line-height:1.4;
     letter-spacing:-.025em;
-    margin-bottom:10px;
+    margin-bottom:5px;
 }
 
 .authors {
-    font-size:12px;
-    line-height:1.7;
-    color:var(--muted);
-    margin-bottom:13px;
+    font-size:16px;
+    line-height:1.6;
+    color:var(--ink);
+    margin-bottom:4px;
 }
 
 .authors strong {
@@ -117,7 +108,7 @@
 }
 
 .authors sup {
-    font-size:9px;
+    font-size:11px;
     line-height:0;
     margin-left:1px;
 }
@@ -126,7 +117,7 @@
     display:flex;
     gap:18px;
     flex-wrap:wrap;
-    font-size:11px;
+    font-size:14px;
 }
 
 .resource-links a {
@@ -145,12 +136,8 @@
 
 @media(max-width:850px) {
     .publication {
-        grid-template-columns:180px minmax(0,1fr);
+        grid-template-columns:34% minmax(0,1fr);
         gap:22px;
-    }
-    .publication-year {
-        grid-template-columns:50px minmax(0,1fr);
-        gap:15px;
     }
 }
 
@@ -158,18 +145,9 @@
     .research-toolbar {
         align-items:flex-start;
         flex-direction:column;
-        margin-bottom:24px;
+        margin-bottom:0;
         gap:14px;
-        padding:16px 0;
-    }
-    .publication-year {
-        grid-template-columns:1fr;
-        gap:0;
-        margin-bottom:24px;
-    }
-    .year-label {
-        font-size:20px;
-        padding-top:6px;
+        padding:0 0 16px;
     }
     .publication {
         grid-template-columns:1fr;
@@ -178,23 +156,43 @@
     }
     .publication-image {
         width:100%;
-        max-width:420px;
     }
-    .publication h3 {
-        font-size:18px;
+    .publication h2 {
+        font-size:20px;
     }
     .authors {
-        font-size:12px;
+        font-size:15px;
     }
     .resource-links {
-        font-size:12px;
+        font-size:15px;
         gap:24px;
     }
     .author-legend {
-        font-size:10px;
+        font-size:12px;
         gap:14px;
     }
-    .publication-year .publication:first-child {
-        padding-top:18px;
-    }
+}
+
+.resource-links-compact {
+    gap:0;
+    font-size:15px;
+    color:var(--accent);
+}
+
+.resource-links-compact a {
+    border-bottom:0;
+    padding-bottom:0;
+}
+
+.resource-links-compact a + a::before {
+    content:"/";
+    color:var(--ink);
+    display:inline-block;
+    margin:0 9px;
+}
+
+.resource-links-compact a:hover {
+    text-decoration:underline;
+    text-decoration-color:var(--gold);
+    text-underline-offset:4px;
 }
