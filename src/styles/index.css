@@ -144,12 +144,6 @@ a:focus-visible,button:focus-visible {
     top:8px;
 }
 
-.clustrmap {
-    height:0;
-    overflow:hidden;
-    opacity:0;
-}
-
 @media(max-width:650px) {
     .site-shell {
         padding:0 24px;

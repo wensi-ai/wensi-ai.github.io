@@ -14,4 +14,4 @@ export default function Research() {
         <div className="publication-list" aria-live="polite">{items.map(item => <ResearchItem props={item} key={item.Name} />)}</div>
     </Layout>
 }
-export const Head = () => <><title>Research — Wensi Ai</title><meta name="description" content="Publications by Wensi Ai on robot learning, simulation, mobile manipulation, and human-robot interaction." /></>
+export const Head = () => <><title>Wensi Ai</title><meta name="description" content="Publications by Wensi Ai on robot learning, simulation, mobile manipulation, and human-robot interaction." /></>
