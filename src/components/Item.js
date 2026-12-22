@@ -53,6 +53,6 @@ export function ProjectItem({ props: item }) {
     const primaryLink = Object.values(item.Links.find(link => link.Website) || item.Links[0])[0]
     return <article className="project">
         <a href={primaryLink} className={`project-image${item.ImageFit === 'contain' ? ' project-image-contain' : ''}`} aria-label={`${item.Name} project`}><img src={item.Img} alt={`${item.Name} preview`} loading="lazy" /></a>
-        <div className="project-copy"><h2><a href={primaryLink}>{item.Name}</a></h2><p>{item.Info}</p><ResourceLinks links={item.Links} /></div>
+        <div className="project-copy"><h2><a href={primaryLink}>{item.Name}</a></h2><p>{item.Info}</p><ResourceLinks links={item.Links} compact /></div>
     </article>
 }
