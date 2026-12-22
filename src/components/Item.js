@@ -5,7 +5,7 @@ import '../styles/projects.css'
 function ResourceLinks({ links, compact = false }) {
     return <div className={`resource-links${compact ? " resource-links-compact" : ""}`}>{links.map(link => {
         const [label, url] = Object.entries(link)[0]
-        return <a href={url} key={label}>{label === 'Github' ? 'Code' : label}{!compact && <> <span aria-hidden="true">↗</span></>}</a>
+        return <a href={url} key={label}>{label === 'Github' ? 'Code' : label}</a>
     })}</div>
 }
 

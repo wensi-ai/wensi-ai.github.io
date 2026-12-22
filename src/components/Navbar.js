@@ -10,7 +10,7 @@ export default function Navbar() {
                 <Link to="/" activeClassName="active">Home</Link>
                 <Link to="/research/" activeClassName="active">Research</Link>
                 <Link to="/projects/" activeClassName="active">Projects</Link>
-                <a href="/Wensi_Ai_CV.pdf">CV <span aria-hidden="true">↗</span></a>
+                <a href="/Wensi_Ai_CV.pdf">CV</a>
             </nav>
         </div>
     </header>

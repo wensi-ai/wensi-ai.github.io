@@ -58,11 +58,6 @@
     text-decoration:none;
 }
 
-.site-header nav a span {
-    font-size:11px;
-    margin-left:3px;
-}
-
 @media(max-width:650px) {
     .site-header {
         width:calc(100% - 48px);
@@ -96,8 +91,4 @@
         width:100%;
         justify-content:space-between;
     }
-}
-
-.site-header nav a span {
-    color:var(--gold);
 }

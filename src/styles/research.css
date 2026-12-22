@@ -125,11 +125,6 @@
     padding-bottom:2px;
 }
 
-.resource-links a span {
-    color:var(--gold);
-    margin-left:4px;
-}
-
 .resource-links a:hover, .resource-links a:focus-visible {
     border-color:var(--gold);
 }
